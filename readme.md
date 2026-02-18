@@ -28,7 +28,7 @@ And much more please check out my repositories: [Sachin's Repos](https://github.
 
 ### GitHub Stats
 
-![Sachin's GitHub stats](https://github-readme-stats.vercel.app/api?username=sachink1729&show_icons=true&theme=radical)
+![Sachin's GitHub stats](https://github-readme-stats.vercel.app/api?username=sachink1729&show_icons=true)
 
 ### Connect with me
 
