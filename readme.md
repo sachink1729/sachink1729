@@ -1,4 +1,4 @@
-### Hi there 👋, I'm [Sachin Khandewal](https://www.linkedin.com/in/sachink1729/) 
+### Hi there 👋, I'm [Sachin Khandelwal](https://www.linkedin.com/in/sachink1729/) 
 
 ![](https://komarev.com/ghpvc/?username=sachink1729&label=You+are+vistor+number:&color=brightgreen)
 
